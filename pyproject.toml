@@ -22,7 +22,6 @@ classifiers = [
 ]
 dependencies = [
   "backports.strenum==1.2.8", # pinned because gdcapi cannot support version >= 1.3.0
-  "certifi>=2026.10.23", # POAM DEV-4543
   "deepdiff",
   "elasticsearch~=7.0",
   "mergedeep",
@@ -105,6 +104,11 @@ runner = "uv-venv-lock-runner"
 [tool.tox.env_run_base.set_env]
 NO_PROXY = "localhost,postgres,elasticsearch"
 no_proxy = "localhost,postgres,elasticsearch"
+
+[tool.uv]
+constraint-dependencies = [
+  "certifi>=2026.10.23"
+]
 
 [[tool.uv.index]]
 name = "nexus"

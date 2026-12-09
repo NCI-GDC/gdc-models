@@ -6,6 +6,9 @@ resolution-markers = [
     "python_full_version < '3.11'",
 ]
 
+[manifest]
+constraints = [{ name = "certifi", specifier = ">=2026.10.23" }]
+
 [[package]]
 name = "attrs"
 version = "26.1.0"
@@ -874,7 +877,6 @@ name = "gdcmodels"
 source = { editable = "." }
 dependencies = [
     { name = "backports-strenum" },
-    { name = "certifi" },
     { name = "deepdiff", version = "9.1.0", source = { registry = "https://nexus.osdc.io/repository/pypi-all/simple" }, marker = "python_full_version < '3.11'" },
     { name = "deepdiff", version = "9.2.1", source = { registry = "https://nexus.osdc.io/repository/pypi-all/simple" }, marker = "python_full_version >= '3.11'" },
     { name = "elasticsearch" },
@@ -904,7 +906,6 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "backports-strenum", specifier = "==1.2.8" },
-    { name = "certifi", specifier = ">=2026.10.23" },
     { name = "deepdiff" },
     { name = "elasticsearch", specifier = "~=7.0" },
     { name = "gdcdatamodel2", marker = "extra == 'sync'" },
