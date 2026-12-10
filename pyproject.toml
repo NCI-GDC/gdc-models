@@ -105,6 +105,11 @@ runner = "uv-venv-lock-runner"
 NO_PROXY = "localhost,postgres,elasticsearch"
 no_proxy = "localhost,postgres,elasticsearch"
 
+[tool.uv]
+constraint-dependencies = [
+  "certifi>=2026.10.23"
+]
+
 [[tool.uv.index]]
 name = "nexus"
 url = "https://nexus.osdc.io/repository/pypi-all/simple"
